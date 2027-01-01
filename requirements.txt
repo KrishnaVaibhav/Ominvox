@@ -23,7 +23,7 @@ pyannote.audio>=3.1
 # Cap <5: coqui-tts 0.27.5 imports transformers.pytorch_utils.isin_mps_friendly,
 # which transformers 5.x removed (upstream declares >=4.57 but forgot the <5 cap).
 transformers>=4.57,<5
-sentencepiece>=0.2
+sentencepiece>=0.2.3
 
 # TTS + voice cloning  (maintained Coqui fork; needs Python <= 3.12)
 coqui-tts>=0.27.5      # XTTS-v2
